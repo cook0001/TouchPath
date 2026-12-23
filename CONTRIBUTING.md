@@ -1,6 +1,6 @@
 # Contributing to TouchPath
 
-Contributions are welcome under the [BSD 3-Clause License](LICENSE).
+Contributions are welcome under the [CPAL-1.0 License](LICENSE) (with commercial dual-licensing in [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)).
 
 ## Guidelines
 
@@ -47,3 +47,7 @@ python3 -I -W error .github/scripts/test_check_agent_policy.py -v
 1. Branch from `main`: `git checkout -b fix/short-description` or `feat/short-description`.
 2. Add a concise entry under `## [Unreleased]` in `CHANGELOG.md`.
 3. Open a pull request against `main` describing the root cause, input/focus safety impact, and the checks you ran.
+
+## Licensing & Developer Certificate of Origin (DCO)
+
+By submitting a pull request or contribution to this repository, you certify that your submission complies with the [Developer Certificate of Origin (DCO 1.1)](https://developercertificate.org/) (please include a `Signed-off-by: Your Name <email>` trailer on commits), and you agree that your contribution is licensed to Daniel Cook (d/b/a PatchCraft) and all recipients under the repository's [CPAL-1.0 License](LICENSE) and may also be included in commercial dual-licensed distributions offered under [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
