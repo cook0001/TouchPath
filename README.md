@@ -43,10 +43,10 @@ Windows 11 touch companion overlay for RuneLite. Provides a relative multi-touch
 
 ## Building on Windows 11
 
-Requires CMake 3.22+ and Visual Studio 2022 (Desktop development with C++ / Windows 10 or 11 SDK).
+Requires CMake 3.22+ and Visual Studio (Desktop development with C++ and Windows 10/11 SDK).
 
 ```powershell
-cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+cmake -S . -B build -A x64
 cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 ```
