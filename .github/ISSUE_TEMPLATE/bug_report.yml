@@ -1,0 +1,70 @@
+name: Bug Report
+description: Report an issue or unexpected touch/overlay behavior in TouchPath
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: app_version
+    attributes:
+      label: TouchPath Version
+      description: Release tag or build version (e.g. v0.1.0).
+      placeholder: "e.g. v0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: hardware
+    attributes:
+      label: Tablet / Device Model & Windows 11 Build
+      description: Include device model, display scaling %, and whether an active stylus is used.
+      placeholder: "e.g. Surface Pro 9 (i7), 150% scaling, Windows 11 24H2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: pad_mode
+    attributes:
+      label: Trackpad Mode
+      description: Which mode were you using when the bug occurred?
+      options:
+        - "Docked (DOCK)"
+        - "Fullscreen (FULL)"
+        - "Off / Rails Only (OFF)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: Clear and concise description of what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps to reproduce the issue.
+      placeholder: |
+        1. Launch TouchPath and RuneLite
+        2. Switch to Docked or Fullscreen mode
+        3. Perform gesture or tap rail button
+        4. Observe unexpected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: config
+    attributes:
+      label: Custom config.ini (if modified)
+      description: Paste any non-default settings from config.ini.
+      render: ini

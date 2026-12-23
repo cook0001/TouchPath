@@ -1,0 +1,35 @@
+name: Feature Request
+description: Propose an enhancement for TouchPath
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: Describe the Windows tablet or RuneLite touch workflow problem this solves.
+      placeholder: "e.g. When doing bank skilling without a keyboard attached, I need..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the expected gesture, rail control, or config behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any alternative approaches or RuneLite plugin settings considered.
+
+  - type: checkboxes
+    id: architecture_alignment
+    attributes:
+      label: Architecture Alignment
+      options:
+        - label: This feature stays strictly external to RuneLite with human-driven input (no client injection, gameplay macros, synthetic cursor paths, or telemetry).
+          required: true

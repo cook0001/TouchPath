@@ -1,0 +1,5 @@
+# Keep all high-severity audits (template-injection, github-app, excessive-permissions,
+# dangerous-triggers, cache-poisoning, etc.) active.
+rules:
+  unpinned-uses:
+    disable: true

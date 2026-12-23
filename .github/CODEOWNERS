@@ -1,0 +1,8 @@
+# Require maintainer review for agent policy files, Win32/core code, build configuration, and CI.
+/AGENTS.md @cook0001
+/CLAUDE.md @cook0001
+/.github/ @cook0001
+/CMakeLists.txt @cook0001
+/src/ @cook0001
+/resources/ @cook0001
+/tests/ @cook0001

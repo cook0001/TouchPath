@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Added repository governance, security policy, contributing guide, issue/PR templates, CodeQL C/C++ scanning, workflow linting (`actionlint` + `zizmor`), Dependabot configuration, and agent policy integrity checks.
+
 ## 0.1.0
 
 - Initial Windows 11 x64 companion overlay for RuneLite (`WM_POINTER` + Direct2D layered HUD).
