@@ -5,6 +5,12 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+# Link the MSVC C/C++ runtime statically in Release so TouchPath.exe runs on any
+# Windows 11 machine without requiring a separate VC++ Redistributable install.
+if(MSVC)
+    set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+endif()
+
 add_library(touchpath_core STATIC
     src/core/config.cpp
     src/core/gesture_engine.cpp
